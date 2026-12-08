@@ -1,0 +1,5 @@
+{
+  "name": "progress-status",
+  "version": "0.1.0",
+  "description": "상태줄에 작업 목록 완료율과 컨텍스트 사용률을 %로 표시"
+}

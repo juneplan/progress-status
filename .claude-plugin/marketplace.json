@@ -1,0 +1,5 @@
+{
+  "name": "progress-status",
+  "owner": { "name": "juneplan" },
+  "plugins": [{ "name": "progress-status", "source": "./" }]
+}
